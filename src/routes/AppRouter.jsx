@@ -1,5 +1,5 @@
-import { BrowserRouter, Routes, Route, Outlet } from 'react-router';
-import Navbar from '../components/Navbar';
+import { BrowserRouter, Routes, Route, Outlet } from 'react-router-dom';
+import Navbar from '../components/NavBar';
 import Footer from '../components/Footer';
 import Portada from '../pages/Portada';
 import Listado from '../pages/Listado';
@@ -25,8 +25,8 @@ export default function AppRouter() {
       <Routes>
         <Route element={<LayoutPrincipal />}>
           <Route path="/" element={<Portada />} />
-          <Route path="/personajes" element={<Listado />} />
-          <Route path="/personajes/:id" element={<Detalle />} />
+          <Route path="/titulos" element={<Listado />} />
+          <Route path="/titulos/:id" element={<Detalle />} />
           <Route path="/favoritos" element={<Favoritos />} />
           <Route path="*" element={<NoEncontrado />} />
         </Route>

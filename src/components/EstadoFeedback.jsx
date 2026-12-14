@@ -15,10 +15,10 @@ export function ErrorFeedback({ mensaje }) {
   );
 }
 
-export function VacioFeedback({ mensaje = "No se encontraron elementos." }) {
+export function VacioFeedback({ mensaje = 'No se encontraron elementos.' }) {
   return (
     <div className="feedback-container vacio">
-      <p>🔍 {mensaje}</p>
+      <p>🎬 {mensaje}</p>
     </div>
   );
 }

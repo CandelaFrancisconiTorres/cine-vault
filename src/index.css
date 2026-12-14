@@ -1,12 +1,12 @@
 :root {
-  --color-fondo: #2e0854;         /* Violeta interdimensional de la serie */
-  --color-superficie: #1d0538;     /* Tarjetas y paneles violeta más oscuro */
-  --color-texto: #e2e8f0;          /* Texto principal legible */
-  --color-primario: #00ff66;       /* Verde portal icónico de la serie */
-  --color-primario-hover: #00cc52; /* Verde portal más oscuro para hover */
-  --color-acento: #97d700;         /* Verde secundario / Moco espacial */
-  --color-morado: #6b21a8;         /* Morado secundario */
-  --color-borde: #4c1185;          /* Bordes en tono violeta brillante */
+  --color-fondo: #2e0854;
+  --color-superficie: #1d0538;
+  --color-texto: #e2e8f0;
+  --color-primario: #00ff66;
+  --color-primario-hover: #00cc52;
+  --color-acento: #97d700;
+  --color-morado: #6b21a8;
+  --color-borde: #4c1185;
   --font-size-titulo: clamp(1.5rem, 4vw, 2.5rem);
 }
 
@@ -118,7 +118,7 @@ body {
 
 .tarjeta-personaje img {
   width: 100%;
-  height: 220px;
+  height: 320px;
   object-fit: cover;
 }
 
@@ -147,11 +147,15 @@ body {
   display: inline-block;
 }
 
-.status-dot.alive { background-color: #10b981; box-shadow: 0 0 6px #10b981; }
-.status-dot.dead { background-color: #ef4444; box-shadow: 0 0 6px #ef4444; }
-.status-dot.unknown { background-color: #f59e0b; }
+.status-dot.alive {
+  background-color: #10b981;
+  box-shadow: 0 0 6px #10b981;
+}
 
-button, .btn-accion, .btn-principal, .btn-favorito {
+button,
+.btn-accion,
+.btn-principal,
+.btn-favorito {
   min-height: 44px;
   min-width: 44px;
   padding: 0.6rem 1.2rem;
@@ -168,14 +172,16 @@ button, .btn-accion, .btn-principal, .btn-favorito {
   transition: background-color 0.2s ease, transform 0.1s ease;
 }
 
-.btn-principal, .btn-accion {
+.btn-principal,
+.btn-accion {
   background-color: var(--color-primario);
   color: #050811;
   border: none;
 }
 
 @media (hover: hover) {
-  .btn-principal:hover, .btn-accion:hover {
+  .btn-principal:hover,
+  .btn-accion:hover {
     background-color: var(--color-primario-hover);
     box-shadow: 0 0 12px rgba(0, 255, 102, 0.4);
   }
@@ -210,7 +216,8 @@ button, .btn-accion, .btn-principal, .btn-favorito {
   gap: 0.75rem;
 }
 
-.form-busqueda input, .filtro-estado select {
+.form-busqueda input,
+.filtro-estado select {
   flex: 1;
   min-height: 44px;
   padding: 0.6rem 1rem;
@@ -221,7 +228,8 @@ button, .btn-accion, .btn-principal, .btn-favorito {
   font-size: 1rem;
 }
 
-.form-busqueda input:focus, .filtro-estado select:focus {
+.form-busqueda input:focus,
+.filtro-estado select:focus {
   outline: none;
   border-color: var(--color-primario);
   box-shadow: 0 0 5px rgba(0, 255, 102, 0.3);

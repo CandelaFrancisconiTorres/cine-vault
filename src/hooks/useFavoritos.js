@@ -1,6 +1,6 @@
 import { useState, useEffect } from 'react';
 
-const CLAVE_STORAGE = 'rick_morty_favoritos_v1';
+const CLAVE_STORAGE = 'cine_vault_favoritos_v1';
 
 export function useFavoritos() {
   const [favoritos, setFavoritos] = useState(() => {
@@ -20,18 +20,17 @@ export function useFavoritos() {
     }
   }, [favoritos]);
 
-  const toggleFavorito = (personaje) => {
+  const toggleFavorito = (titulo) => {
     setFavoritos((prev) => {
-      const existe = prev.some((p) => p.id === personaje.id);
+      const existe = prev.some((item) => item.id === titulo.id);
       if (existe) {
-        return prev.filter((p) => p.id !== personaje.id);
-      } else {
-        return [...prev, personaje];
+        return prev.filter((item) => item.id !== titulo.id);
       }
+      return [...prev, titulo];
     });
   };
 
-  const esFavorito = (id) => favoritos.some((p) => p.id === id);
+  const esFavorito = (id) => favoritos.some((item) => item.id === id);
 
   return { favoritos, toggleFavorito, esFavorito };
 }

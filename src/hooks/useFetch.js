@@ -10,7 +10,6 @@ export function useFetch(fetchFunction, dependencies = []) {
     setLoading(true);
     setError(null);
 
-    // Validación previa si el navegador está offline
     if (!navigator.onLine) {
       setError('No hay conexión a internet. Verificá tu red para cargar los datos.');
       setLoading(false);
@@ -24,7 +23,6 @@ export function useFetch(fetchFunction, dependencies = []) {
       })
       .catch((err) => {
         if (err.name !== 'AbortError') {
-          // Si falla la red o no hay conexión
           if (!navigator.onLine || err.message === 'Failed to fetch') {
             setError('Estás offline. Comprobá tu conexión a internet.');
           } else {

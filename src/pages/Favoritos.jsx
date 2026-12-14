@@ -1,5 +1,5 @@
 import { useFavoritos } from '../hooks/useFavoritos';
-import TarjetaPersonaje from '../components/TarjetaPersonaje';
+import TarjetaTitulo from '../components/TarjetaTitulo';
 import { VacioFeedback } from '../components/EstadoFeedback';
 
 export default function Favoritos() {
@@ -7,16 +7,16 @@ export default function Favoritos() {
 
   return (
     <section className="favoritos-seccion">
-      <h2>Tus Personajes Favoritos</h2>
+      <h2>Tus Títulos Favoritos</h2>
       {favoritos.length === 0 ? (
-        <VacioFeedback mensaje="Aún no tenés personajes marcados como favoritos." />
+        <VacioFeedback mensaje="Aún no tenés películas o series marcadas como favoritas." />
       ) : (
         <div className="grilla-personajes">
-          {favoritos.map((personaje) => (
-            <TarjetaPersonaje
-              key={personaje.id}
-              personaje={personaje}
-              esFavorito={esFavorito(personaje.id)}
+          {favoritos.map((titulo) => (
+            <TarjetaTitulo
+              key={titulo.id}
+              titulo={titulo}
+              esFavorito={esFavorito(titulo.id)}
               onToggleFavorito={toggleFavorito}
             />
           ))}
